@@ -1,6 +1,6 @@
 + Стили мебели и интерьера
 
-[[html]]
+
 <p class="MsoNormal" style="text-align: center;"><span style="font-weight: bold; font-family: AGKornelia; font-size: 18pt;">Содержание</span></p>
 <h3 style="font-family: &quot;Open Sans&quot;, sans-serif; color: rgb(102, 102, 102); text-align: center;"><a href="https://mebelcresent.ru/vsjo-o-mebeli--furniture-i-materiale/stili-interera/#sovremennye" rel="dofollow" target="_blank" style="background-color: rgb(255, 255, 255); font-family: inherit;"><span style="font-weight: bold;">1. Современные стили</span><br></a></h3>
 <h3 style="font-family: &quot;Open Sans&quot;, sans-serif; color: rgb(102, 102, 102); text-align: center;"><a href="https://mebelcresent.ru/vsjo-o-mebeli--furniture-i-materiale/stili-interera/#bayhauz" rel="dofollow" target="_blank"style="background-color: rgb(255, 255, 255); font-family: inherit;">1.1. Баухауз</a></h3>
@@ -45,9 +45,7 @@
 <h3 style="font-family: &quot;Open Sans&quot;, sans-serif; color: rgb(102, 102, 102); text-align: center;"><a href="https://mebelcresent.ru/vsjo-o-mebeli--furniture-i-materiale/stili-interera/#Franc_provans" rel="dofollow" target="_blank" style="background-color: rgb(255, 255, 255); font-family: inherit;">3.7. Французский Прованс</a></h3>
 <h3 style="font-family: &quot;Open Sans&quot;, sans-serif; color: rgb(102, 102, 102); text-align: center;"><a href="https://mebelcresent.ru/vsjo-o-mebeli--furniture-i-materiale/stili-interera/#Russkii" rel="dofollow" target="_blank" style="background-color: rgb(255, 255, 255); font-family: inherit;">3.8. Русский</a></h3>
 <h3 style="font-family: &quot;Open Sans&quot;, sans-serif; color: rgb(102, 102, 102); text-align: center;"><a href="https://mebelcresent.ru/vsjo-o-mebeli--furniture-i-materiale/stili-interera/#Indiiskii" rel="dofollow" target="_blank" style="background-color: rgb(255, 255, 255); font-family: inherit;">3.9. Индийский</a></h3>
-[[/html]]
 
-[[html]]
 
 <a href="https://mebelcresent.ru/katalog-tovarov/banketki/" target="_blank" title="Mebelcresent">Смотреть банкетки в Воронеже</a>
 <br>
@@ -373,4 +371,3 @@
 <br>
 <a href="https://mebelcresent.ru/katalog-tovarov/jelektrokamini/" target="_blank" title="Мебель по низким ценам">Каталог электрокаминов в Воронеже онлайн</a>
 <br>
-[[/html]]
