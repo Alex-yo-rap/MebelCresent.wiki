@@ -2,7 +2,7 @@
 ## Адреса магазинов мебели в Воронеже
 ### [Холмистая 68 корпус 4](https://yandex.ru/profile/169372354123?no-distribution=1&source=wizbiz_new_map_single)
 ### [Ленинский Проспект 156В](https://yandex.ru/profile/1350536472?no-distribution=1&source=wizbiz_new_map_single)
-![1340-dechevle](https://user-images.githubusercontent.com/86437378/161053445-f89a453e-db6e-4687-9f62-03fd47ec25ad.jpg)
+
  ![MebelCresent_animations](https://user-images.githubusercontent.com/86437378/160420296-d03a73c4-225b-4adb-87e8-4bdfccd09c85.jpg)
 <div><p class="MsoNormal" style="text-align: center;"><span style="font-size: 32pt; line-height: 28.5333px; font-family: AdverGothicCamC;"><a href="https://mebelcresent.ru/image/catalog/blogs/delivery/delivery.html" target="_blank"><span style="background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><span style="background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;">Смотреть интересную анимацию на полном экране</span></span></a><span style="background-image: initial; background-position:
 
@@ -21,4 +21,4 @@
 ![08](https://user-images.githubusercontent.com/86437378/160635801-5901197c-5e0a-4f12-8a4c-0227a264e175.jpg)
 ![07](https://user-images.githubusercontent.com/86437378/160635845-7c910b17-09da-4c1a-8226-9de0bdf3f2fb.jpg)
 ![04](https://user-images.githubusercontent.com/86437378/160635870-5398c072-6270-441b-a287-7badeb9c98a2.jpg)
-
+![1340-dechevle](https://user-images.githubusercontent.com/86437378/161053445-f89a453e-db6e-4687-9f62-03fd47ec25ad.jpg)
