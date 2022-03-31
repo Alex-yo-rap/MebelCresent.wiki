@@ -4,11 +4,10 @@
 ### [Ленинский Проспект 156В](https://yandex.ru/profile/1350536472?no-distribution=1&source=wizbiz_new_map_single)
 
  ![MebelCresent_animations](https://user-images.githubusercontent.com/86437378/160420296-d03a73c4-225b-4adb-87e8-4bdfccd09c85.jpg)
-
 <div><p class="MsoNormal" style="text-align: center;"><span style="font-size: 32pt; line-height: 28.5333px; font-family: AdverGothicCamC;"><a href="https://mebelcresent.ru/image/catalog/blogs/delivery/delivery.html" target="_blank"><span style="background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><span style="background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;">Смотреть интересную анимацию на полном экране</span></span></a><span style="background-image: initial; background-position:
 
 ***
-![Naidi-deshevle-2](https://user-images.githubusercontent.com/86437378/161052709-e10810ed-d409-489c-bce5-3582f40025d0.jpg)
+![Naidi-deshevle-1280](https://user-images.githubusercontent.com/86437378/161053014-316894ee-7894-4726-a0e8-2d0e1b7e9f65.jpg)
 ![Bespl_dostavka-2-2](https://user-images.githubusercontent.com/86437378/160635457-9a0ad1fa-aec6-4018-99ff-9a2db964cf98.jpg)
 ![2](https://user-images.githubusercontent.com/86437378/160635499-2544542c-9170-4670-96c9-75c66b93349b.jpg)
 ![cash-back-tigre](https://user-images.githubusercontent.com/86437378/160635547-a6a98428-8164-4394-876e-c047fba99cd9.jpg)
