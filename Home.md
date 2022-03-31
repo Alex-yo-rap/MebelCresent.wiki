@@ -8,7 +8,7 @@
 <div><p class="MsoNormal" style="text-align: center;"><span style="font-size: 32pt; line-height: 28.5333px; font-family: AdverGothicCamC;"><a href="https://mebelcresent.ru/image/catalog/blogs/delivery/delivery.html" target="_blank"><span style="background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><span style="background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;">Смотреть интересную анимацию на полном экране</span></span></a><span style="background-image: initial; background-position:
 
 ***
-
+![Naidi-deshevle-2](https://user-images.githubusercontent.com/86437378/161052709-e10810ed-d409-489c-bce5-3582f40025d0.jpg)
 ![Bespl_dostavka-2-2](https://user-images.githubusercontent.com/86437378/160635457-9a0ad1fa-aec6-4018-99ff-9a2db964cf98.jpg)
 ![2](https://user-images.githubusercontent.com/86437378/160635499-2544542c-9170-4670-96c9-75c66b93349b.jpg)
 ![cash-back-tigre](https://user-images.githubusercontent.com/86437378/160635547-a6a98428-8164-4394-876e-c047fba99cd9.jpg)
